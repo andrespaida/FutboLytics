@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FutboLytics — Dashboard Premium</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="nav-logo">
+      <span class="trophy-icon">🏆</span>
+      <span class="nav-brand">FutboL<span class="accent">ytics</span></span>
+    </div>
+    <nav class="nav-links">
+      <a href="#favoritos" class="nav-link active">Favoritos</a>
+      <a href="#jugadores" class="nav-link">Estrellas</a>
+      <a href="#probabilidades" class="nav-link">Predicciones</a>
+    </nav>
+    <div class="nav-badge">
+      <span class="live-dot"></span>
+      <span>EN VIVO</span>
+    </div>
+  </header>
+
+  <!-- HERO BANNER -->
+  <section class="hero">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-content">
+      <div class="hero-label">ANÁLISIS PREDICTIVO</div>
+      <h1 class="hero-title">
+        Copa del <span class="gold-text">Mundo 2026</span>
+      </h1>
+      <p class="hero-subtitle">Estadísticas, favoritos y proyecciones del torneo más grande del mundo</p>
+      <div class="hero-stats">
+        <div class="hero-stat">
+          <span class="stat-num" data-target="48">0</span>
+          <span class="stat-lbl">Selecciones</span>
+        </div>
+        <div class="hero-divider"></div>
+        <div class="hero-stat">
+          <span class="stat-num" data-target="104">0</span>
+          <span class="stat-lbl">Partidos</span>
+        </div>
+        <div class="hero-divider"></div>
+        <div class="hero-stat">
+          <span class="stat-num" data-target="5">0</span>
+          <span class="stat-lbl">Favoritos Top</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-globe">🌐</div>
+  </section>
+
+  <!-- MAIN CONTENT -->
+  <main class="main-grid">
+
+    <!-- ============ SECCIÓN 1: FAVORITOS ============ -->
+    <section class="section" id="favoritos">
+      <div class="section-header">
+        <div class="section-tag">SECCIÓN 01</div>
+        <h2 class="section-title">Favoritos para ganar la <span class="accent">Copa</span></h2>
+        <p class="section-desc">Basado en modelos estadísticos, rendimiento histórico y plantilla actual</p>
+      </div>
+
+      <div class="favorites-grid">
+
+        <div class="fav-card fav-featured" data-rank="1">
+          <div class="fav-rank">#1</div>
+          <div class="fav-flag">🇦🇷</div>
+          <div class="fav-info">
+            <h3 class="fav-name">Argentina</h3>
+            <span class="fav-conf">CONMEBOL</span>
+            <div class="fav-tags">
+              <span class="tag tag-champion">Campeón Vigente</span>
+              <span class="tag tag-hot">🔥 Favorito</span>
+            </div>
+          </div>
+          <div class="fav-meter">
+            <div class="meter-label">
+              <span>Favoritismo</span>
+              <span class="meter-pct" data-pct="28">0%</span>
+            </div>
+            <div class="meter-track">
+              <div class="meter-fill" data-width="28" style="width:0%"></div>
+            </div>
+            <div class="fav-extra">
+              <span>🏆 3 títulos mundiales</span>
+              <span>⭐ FIFA #1</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="fav-card" data-rank="2">
+          <div class="fav-rank">#2</div>
+          <div class="fav-flag">🇫🇷</div>
+          <div class="fav-info">
+            <h3 class="fav-name">Francia</h3>
+            <span class="fav-conf">UEFA</span>
+            <div class="fav-tags">
+              <span class="tag tag-strong">Potencia Europea</span>
+            </div>
+          </div>
+          <div class="fav-meter">
+            <div class="meter-label">
+              <span>Favoritismo</span>
+              <span class="meter-pct" data-pct="24">0%</span>
+            </div>
+            <div class="meter-track">
+              <div class="meter-fill" data-width="24" style="width:0%"></div>
+            </div>
+            <div class="fav-extra">
+              <span>🏆 2 títulos mundiales</span>
+              <span>⭐ FIFA #2</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="fav-card" data-rank="3">
+          <div class="fav-rank">#3</div>
+          <div class="fav-flag">🇧🇷</div>
+          <div class="fav-info">
+            <h3 class="fav-name">Brasil</h3>
+            <span class="fav-conf">CONMEBOL</span>
+            <div class="fav-tags">
+              <span class="tag tag-strong">Récord Mundial</span>
+            </div>
+          </div>
+          <div class="fav-meter">
+            <div class="meter-label">
+              <span>Favoritismo</span>
+              <span class="meter-pct" data-pct="21">0%</span>
+            </div>
+            <div class="meter-track">
+              <div class="meter-fill" data-width="21" style="width:0%"></div>
+            </div>
+            <div class="fav-extra">
+              <span>🏆 5 títulos mundiales</span>
+              <span>⭐ FIFA #5</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="fav-card" data-rank="4">
+          <div class="fav-rank">#4</div>
+          <div class="fav-flag">🏴󠁧󠁢󠁥󠁮󠁧󠁿</div>
+          <div class="fav-info">
+            <h3 class="fav-name">Inglaterra</h3>
+            <span class="fav-conf">UEFA</span>
+            <div class="fav-tags">
+              <span class="tag tag-rising">En Ascenso</span>
+            </div>
+          </div>
+          <div class="fav-meter">
+            <div class="meter-label">
+              <span>Favoritismo</span>
+              <span class="meter-pct" data-pct="15">0%</span>
+            </div>
+            <div class="meter-track">
+              <div class="meter-fill" data-width="15" style="width:0%"></div>
+            </div>
+            <div class="fav-extra">
+              <span>🏆 1 título mundial</span>
+              <span>⭐ FIFA #4</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="fav-card" data-rank="5">
+          <div class="fav-rank">#5</div>
+          <div class="fav-flag">🇪🇸</div>
+          <div class="fav-info">
+            <h3 class="fav-name">España</h3>
+            <span class="fav-conf">UEFA</span>
+            <div class="fav-tags">
+              <span class="tag tag-rising">Generación Dorada</span>
+            </div>
+          </div>
+          <div class="fav-meter">
+            <div class="meter-label">
+              <span>Favoritismo</span>
+              <span class="meter-pct" data-pct="12">0%</span>
+            </div>
+            <div class="meter-track">
+              <div class="meter-fill" data-width="12" style="width:0%"></div>
+            </div>
+            <div class="fav-extra">
+              <span>🏆 1 título mundial</span>
+              <span>⭐ FIFA #7</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============ SECCIÓN 2: JUGADORES ESTRELLA ============ -->
+    <section class="section" id="jugadores">
+      <div class="section-header">
+        <div class="section-tag">SECCIÓN 02</div>
+        <h2 class="section-title">Estrellas del <span class="accent">Mundial</span></h2>
+        <p class="section-desc">Los jugadores más influyentes y determinantes del torneo</p>
+      </div>
+
+      <div class="players-grid">
+
+        <div class="player-card player-goat">
+          <div class="player-number">10</div>
+          <div class="player-aura"></div>
+          <div class="player-top">
+            <div class="player-avatar">🐐</div>
+            <div class="player-crown">👑</div>
+          </div>
+          <div class="player-body">
+            <h3 class="player-name">Lionel Messi</h3>
+            <div class="player-meta">
+              <span class="player-flag">🇦🇷</span>
+              <span class="player-country">Argentina</span>
+              <span class="player-pos pos-fw">DEL</span>
+            </div>
+            <div class="player-stats">
+              <div class="pstat">
+                <span class="pstat-val">12</span>
+                <span class="pstat-lbl">Goles</span>
+              </div>
+              <div class="pstat">
+                <span class="pstat-val">9</span>
+                <span class="pstat-lbl">Asist.</span>
+              </div>
+              <div class="pstat">
+                <span class="pstat-val">96</span>
+                <span class="pstat-lbl">Rating</span>
+              </div>
+            </div>
+            <div class="player-bar-wrap">
+              <div class="player-bar-label">Impacto Global</div>
+              <div class="player-bar-track">
+                <div class="player-bar-fill" data-width="96" style="width:0%"></div>
+              </div>
+            </div>
+          </div>
+          <div class="player-badge">GOAT</div>
+        </div>
+
+        <div class="player-card">
+          <div class="player-number">7</div>
+          <div class="player-aura aura-blue"></div>
+          <div class="player-top">
+            <div class="player-avatar">⚡</div>
+          </div>
+          <div class="player-body">
+            <h3 class="player-name">Kylian Mbappé</h3>
+            <div class="player-meta">
+              <span class="player-flag">🇫🇷</span>
+              <span class="player-country">Francia</span>
+              <span class="player-pos pos-fw">DEL</span>
+            </div>
+            <div class="player-stats">
+              <div class="pstat">
+                <span class="pstat-val">11</span>
+                <span class="pstat-lbl">Goles</span>
+              </div>
+              <div class="pstat">
+                <span class="pstat-val">6</span>
+                <span class="pstat-lbl">Asist.</span>
+              </div>
+              <div class="pstat">
+                <span class="pstat-val">94</span>
+                <span class="pstat-lbl">Rating</span>
+              </div>
+            </div>
+            <div class="player-bar-wrap">
+              <div class="player-bar-label">Impacto Global</div>
+              <div class="player-bar-track">
+                <div class="player-bar-fill" data-width="94" style="width:0%"></div>
+              </div>
+            </div>
+          </div>
+          <div class="player-badge badge-blue">VELOZ</div>
+        </div>
+
+        <div class="player-card">
+          <div class="player-number">22</div>
+          <div class="player-aura aura-red"></div>
+          <div class="player-top">
+            <div class="player-avatar">🎯</div>
+          </div>
+          <div class="player-body">
+            <h3 class="player-name">Jude Bellingham</h3>
+            <div class="player-meta">
+              <span class="player-flag">🏴󠁧󠁢󠁥󠁮󠁧󠁿</span>
+              <span class="player-country">Inglaterra</span>
+              <span class="player-pos pos-mc">MC</span>
+            </div>
+            <div class="player-stats">
+              <div class="pstat">
+                <span class="pstat-val">8</span>
+                <span class="pstat-lbl">Goles</span>
+              </div>
+              <div class="pstat">
+                <span class="pstat-val">7</span>
+                <span class="pstat-lbl">Asist.</span>
+              </div>
+              <div class="pstat">
+                <span class="pstat-val">92</span>
+                <span class="pstat-lbl">Rating</span>
+              </div>
+            </div>
+            <div class="player-bar-wrap">
+              <div class="player-bar-label">Impacto Global</div>
+              <div class="player-bar-track">
+                <div class="player-bar-fill" data-width="92" style="width:0%"></div>
+              </div>
+            </div>
+          </div>
+          <div class="player-badge badge-red">MOTOR</div>
+        </div>
+
+        <div class="player-card">
+          <div class="player-number">7</div>
+          <div class="player-aura aura-yellow"></div>
+          <div class="player-top">
+            <div class="player-avatar">🌟</div>
+          </div>
+          <div class="player-body">
+            <h3 class="player-name">Vinícius Jr.</h3>
+            <div class="player-meta">
+              <span class="player-flag">🇧🇷</span>
+              <span class="player-country">Brasil</span>
+              <span class="player-pos pos-fw">EXT</span>
+            </div>
+            <div class="player-stats">
+              <div class="pstat">
+                <span class="pstat-val">9</span>
+                <span class="pstat-lbl">Goles</span>
+              </div>
+              <div class="pstat">
+                <span class="pstat-val">8</span>
+                <span class="pstat-lbl">Asist.</span>
+              </div>
+              <div class="pstat">
+                <span class="pstat-val">91</span>
+                <span class="pstat-lbl">Rating</span>
+              </div>
+            </div>
+            <div class="player-bar-wrap">
+              <div class="player-bar-label">Impacto Global</div>
+              <div class="player-bar-track">
+                <div class="player-bar-fill" data-width="91" style="width:0%"></div>
+              </div>
+            </div>
+          </div>
+          <div class="player-badge badge-yellow">MAGIA</div>
+        </div>
+
+        <div class="player-card">
+          <div class="player-number">9</div>
+          <div class="player-aura aura-teal"></div>
+          <div class="player-top">
+            <div class="player-avatar">💪</div>
+          </div>
+          <div class="player-body">
+            <h3 class="player-name">Erling Haaland</h3>
+            <div class="player-meta">
+              <span class="player-flag">🇳🇴</span>
+              <span class="player-country">Noruega</span>
+              <span class="player-pos pos-fw">DC</span>
+            </div>
+            <div class="player-stats">
+              <div class="pstat">
+                <span class="pstat-val">14</span>
+                <span class="pstat-lbl">Goles</span>
+              </div>
+              <div class="pstat">
+                <span class="pstat-val">3</span>
+                <span class="pstat-lbl">Asist.</span>
+              </div>
+              <div class="pstat">
+                <span class="pstat-val">90</span>
+                <span class="pstat-lbl">Rating</span>
+              </div>
+            </div>
+            <div class="player-bar-wrap">
+              <div class="player-bar-label">Impacto Global</div>
+              <div class="player-bar-track">
+                <div class="player-bar-fill" data-width="90" style="width:0%"></div>
+              </div>
+            </div>
+          </div>
+          <div class="player-badge badge-teal">MÁQUINA</div>
+        </div>
+
+      </div>
+      
+    </section>
+
+    <!-- ============ SECCIÓN 3: PROBABILIDADES ============ -->
+    <section class="section" id="probabilidades">
+      <div class="section-header">
+        <div class="section-tag">SECCIÓN 03</div>
+        <h2 class="section-title">Probabilidades de <span class="accent">Victoria</span></h2>
+        <p class="section-desc">Proyecciones calculadas mediante modelos de Machine Learning y análisis de datos históricos</p>
+      </div>
+
+      <div class="probs-layout">
+
+        <!-- Chart de barras horizontal -->
+        <div class="probs-chart-panel">
+          <div class="panel-title">📊 Distribución de Probabilidades</div>
+          <div class="chart-rows">
+
+            <div class="chart-row">
+              <div class="chart-flag-name">
+                <span class="cr-flag">🇦🇷</span>
+                <span class="cr-name">Argentina</span>
+              </div>
+              <div class="chart-bar-zone">
+                <div class="chart-bar-track">
+                  <div class="chart-bar-fill cb-gold" data-width="28" style="width:0%">
+                    <span class="cb-label">28%</span>
+                  </div>
+                </div>
+              </div>
+              <span class="chart-pct">28%</span>
+            </div>
+
+            <div class="chart-row">
+              <div class="chart-flag-name">
+                <span class="cr-flag">🇫🇷</span>
+                <span class="cr-name">Francia</span>
+              </div>
+              <div class="chart-bar-zone">
+                <div class="chart-bar-track">
+                  <div class="chart-bar-fill cb-blue" data-width="24" style="width:0%">
+                    <span class="cb-label">24%</span>
+                  </div>
+                </div>
+              </div>
+              <span class="chart-pct">24%</span>
+            </div>
+
+            <div class="chart-row">
+              <div class="chart-flag-name">
+                <span class="cr-flag">🇧🇷</span>
+                <span class="cr-name">Brasil</span>
+              </div>
+              <div class="chart-bar-zone">
+                <div class="chart-bar-track">
+                  <div class="chart-bar-fill cb-green" data-width="21" style="width:0%">
+                    <span class="cb-label">21%</span>
+                  </div>
+                </div>
+              </div>
+              <span class="chart-pct">21%</span>
+            </div>
+
+            <div class="chart-row">
+              <div class="chart-flag-name">
+                <span class="cr-flag">🏴󠁧󠁢󠁥󠁮󠁧󠁿</span>
+                <span class="cr-name">Inglaterra</span>
+              </div>
+              <div class="chart-bar-zone">
+                <div class="chart-bar-track">
+                  <div class="chart-bar-fill cb-red" data-width="15" style="width:0%">
+                    <span class="cb-label">15%</span>
+                  </div>
+                </div>
+              </div>
+              <span class="chart-pct">15%</span>
+            </div>
+
+            <div class="chart-row">
+              <div class="chart-flag-name">
+                <span class="cr-flag">🇪🇸</span>
+                <span class="cr-name">España</span>
+              </div>
+              <div class="chart-bar-zone">
+                <div class="chart-bar-track">
+                  <div class="chart-bar-fill cb-orange" data-width="12" style="width:0%">
+                    <span class="cb-label">12%</span>
+                  </div>
+                </div>
+              </div>
+              <span class="chart-pct">12%</span>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Tabla de probabilidades detallada -->
+        <div class="probs-table-panel">
+          <div class="panel-title">📋 Análisis Detallado</div>
+          <table class="prob-table">
+            <thead>
+              <tr>
+                <th>#</th>
+                <th>Selección</th>
+                <th>Prob.</th>
+                <th>Tendencia</th>
+                <th>Cuota</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="row-gold">
+                <td><span class="rank-badge r1">1</span></td>
+                <td><span class="tr-flag">🇦🇷</span> Argentina</td>
+                <td><strong>28%</strong></td>
+                <td><span class="trend up">▲ +2.1%</span></td>
+                <td>3.6x</td>
+              </tr>
+              <tr>
+                <td><span class="rank-badge r2">2</span></td>
+                <td><span class="tr-flag">🇫🇷</span> Francia</td>
+                <td><strong>24%</strong></td>
+                <td><span class="trend up">▲ +0.8%</span></td>
+                <td>4.2x</td>
+              </tr>
+              <tr>
+                <td><span class="rank-badge r3">3</span></td>
+                <td><span class="tr-flag">🇧🇷</span> Brasil</td>
+                <td><strong>21%</strong></td>
+                <td><span class="trend down">▼ -1.3%</span></td>
+                <td>4.8x</td>
+              </tr>
+              <tr>
+                <td><span class="rank-badge">4</span></td>
+                <td><span class="tr-flag">🏴󠁧󠁢󠁥󠁮󠁧󠁿</span> Inglaterra</td>
+                <td><strong>15%</strong></td>
+                <td><span class="trend up">▲ +0.5%</span></td>
+                <td>6.7x</td>
+              </tr>
+              <tr>
+                <td><span class="rank-badge">5</span></td>
+                <td><span class="tr-flag">🇪🇸</span> España</td>
+                <td><strong>12%</strong></td>
+                <td><span class="trend neutral">— 0.0%</span></td>
+                <td>8.3x</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <div class="model-note">
+            <span>🤖</span>
+            <p>Predicciones generadas con modelo estadístico v4.2 — Actualización: <strong>Tiempo real</strong></p>
+          </div>
+        </div>
+
+        <!-- Donut-style visual indicators -->
+        <div class="probs-rings-panel">
+          <div class="panel-title">🎯 Indicadores Clave</div>
+          <div class="rings-grid">
+
+            <div class="ring-item">
+              <svg class="ring-svg" viewBox="0 0 80 80">
+                <circle class="ring-bg" cx="40" cy="40" r="32"/>
+                <circle class="ring-fill ring-gold" cx="40" cy="40" r="32"
+                  stroke-dasharray="201" stroke-dashoffset="201"
+                  data-dash="56"/>
+              </svg>
+              <div class="ring-label">
+                <span class="ring-flag">🇦🇷</span>
+                <span class="ring-name">ARG</span>
+                <span class="ring-pct">28%</span>
+              </div>
+            </div>
+
+            <div class="ring-item">
+              <svg class="ring-svg" viewBox="0 0 80 80">
+                <circle class="ring-bg" cx="40" cy="40" r="32"/>
+                <circle class="ring-fill ring-blue2" cx="40" cy="40" r="32"
+                  stroke-dasharray="201" stroke-dashoffset="201"
+                  data-dash="48"/>
+              </svg>
+              <div class="ring-label">
+                <span class="ring-flag">🇫🇷</span>
+                <span class="ring-name">FRA</span>
+                <span class="ring-pct">24%</span>
+              </div>
+            </div>
+
+            <div class="ring-item">
+              <svg class="ring-svg" viewBox="0 0 80 80">
+                <circle class="ring-bg" cx="40" cy="40" r="32"/>
+                <circle class="ring-fill ring-green2" cx="40" cy="40" r="32"
+                  stroke-dasharray="201" stroke-dashoffset="201"
+                  data-dash="42"/>
+              </svg>
+              <div class="ring-label">
+                <span class="ring-flag">🇧🇷</span>
+                <span class="ring-name">BRA</span>
+                <span class="ring-pct">21%</span>
+              </div>
+            </div>
+
+            <div class="ring-item">
+              <svg class="ring-svg" viewBox="0 0 80 80">
+                <circle class="ring-bg" cx="40" cy="40" r="32"/>
+                <circle class="ring-fill ring-red2" cx="40" cy="40" r="32"
+                  stroke-dasharray="201" stroke-dashoffset="201"
+                  data-dash="30"/>
+              </svg>
+              <div class="ring-label">
+                <span class="ring-flag">🏴󠁧󠁢󠁥󠁮󠁧󠁿</span>
+                <span class="ring-name">ENG</span>
+                <span class="ring-pct">15%</span>
+              </div>
+            </div>
+
+            <div class="ring-item">
+              <svg class="ring-svg" viewBox="0 0 80 80">
+                <circle class="ring-bg" cx="40" cy="40" r="32"/>
+                <circle class="ring-fill ring-orange2" cx="40" cy="40" r="32"
+                  stroke-dasharray="201" stroke-dashoffset="201"
+                  data-dash="24"/>
+              </svg>
+              <div class="ring-label">
+                <span class="ring-flag">🇪🇸</span>
+                <span class="ring-name">ESP</span>
+                <span class="ring-pct">12%</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <span>🏆 WCAnalytics © 2026</span>
+      <span>Datos estadísticos con fines informativos</span>
+      <span>Powered by Analytics Engine v4.2</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
